@@ -15,7 +15,7 @@ const STUDIO = {
   phone: "[91 8667033144]",           // example: +91 98765 43210
   email: "[dmblockowner@gmail.com]",                  // example: hello@yourstudio.com
   whatsapp: "https://wa.me/918667033144",
-  instagram: "[https://www.instagram.com/dmblockweddings?hvrq=bjJnYzM2N29nbXY2]"      // full link or just your @handle
+  instagram: "https://www.instagram.com/dmblockweddings?hvrq=bjJnYzM2N29nbXY2"      // full link or just your @handle
 };
 
 /* ---------- Shared settings (no need to change) ---------- */
