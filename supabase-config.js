@@ -14,7 +14,7 @@ const STUDIO = {
   tagline: "Your wedding, told in photographs you will want to hold on to",
   phone: "[91 8667033144]",           // example: +91 98765 43210
   email: "[dmblockowner@gmail.com]",                  // example: hello@yourstudio.com
-  whatsapp: "[91 8667033144]",        // country code + number, digits only
+  whatsapp: "https://wa.me/918667033144",
   instagram: "[https://www.instagram.com/dmblockweddings?hvrq=bjJnYzM2N29nbXY2]"      // full link or just your @handle
 };
 
