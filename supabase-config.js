@@ -10,7 +10,7 @@ const SUPABASE_URL = "https://uafdzbtaxqkujvwelkup.supabase.co";
 const SUPABASE_KEY = "sb_publishable_BlGW4I7v8ej-1aPacsBwxw_W8P71RF0";
 
 const STUDIO = {
-  name: "[DM BLOCK]",
+  name: "DM BLOCK",
   tagline: "Your wedding, told in photographs you will want to hold on to",
   phone: "91 8667033144",           // example: +91 98765 43210
   email: "dmblockowner@gmail.com",                  // example: hello@yourstudio.com
