@@ -12,8 +12,8 @@ const SUPABASE_KEY = "sb_publishable_BlGW4I7v8ej-1aPacsBwxw_W8P71RF0";
 const STUDIO = {
   name: "[DM BLOCK]",
   tagline: "Your wedding, told in photographs you will want to hold on to",
-  phone: "[91 8667033144]",           // example: +91 98765 43210
-  email: "[dmblockowner@gmail.com]",                  // example: hello@yourstudio.com
+  phone: "91 8667033144",           // example: +91 98765 43210
+  email: "dmblockowner@gmail.com",                  // example: hello@yourstudio.com
   whatsapp: "https://wa.me/918667033144",
   instagram: "https://www.instagram.com/dmblockweddings?hvrq=bjJnYzM2N29nbXY2"      // full link or just your @handle
 };
