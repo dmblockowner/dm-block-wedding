@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Studio admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase-config.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <header class="topbar glass">
+    <h1>Studio admin</h1>
+    <div class="topbar-right">
+      <a href="index.html" target="_blank" rel="noopener">View website</a>
+      <span id="userEmail"></span>
+      <button id="logoutBtn" type="button" class="btn btn-outline" hidden>Log out</button>
+    </div>
+  </header>
+
+  <main>
+    <p id="loading" class="panel glass narrow">Checking your login… If this message stays, check supabase-config.js for a typing mistake.</p>
+    <p id="setupNotice" class="panel glass narrow msg-error" role="alert" hidden></p>
+
+    <!-- Login only. There is deliberately no sign-up option. -->
+    <section id="loginView" class="panel glass narrow" hidden>
+      <h2>Log in</h2>
+      <form id="loginForm">
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button id="loginBtn" type="submit" class="btn btn-primary">Log in</button>
+      </form>
+      <p id="loginMsg" class="msg msg-error" role="alert"></p>
+    </section>
+
+    <div id="dashboard" hidden>
+      <section class="panel glass">
+        <h2>Upload photos</h2>
+        <label id="dropzone" class="dropzone">
+          <input id="fileInput" class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          <strong>Drag photos here, or click to choose</strong>
+          <span>JPG, PNG or WebP. Up to 10 photos at a time.</span>
+        </label>
+
+        <div class="bulk">
+          <label for="bulkCategory">Category for all</label>
+          <select id="bulkCategory"></select>
+        </div>
+
+        <ul id="queue" class="queue"></ul>
+
+        <div class="upload-actions">
+          <button id="uploadBtn" type="button" class="btn btn-primary" disabled>Upload photos</button>
+          <button id="clearBtn" type="button" class="btn btn-outline" disabled>Clear list</button>
+        </div>
+        <progress id="overall" max="100" value="0" aria-label="Total upload progress" hidden></progress>
+        <p id="uploadMsg" class="msg" role="status"></p>
+      </section>
+
+      <section class="panel glass">
+        <div class="library-head">
+          <h2>Uploaded photos <span id="count"></span></h2>
+          <select id="libraryFilter" aria-label="Show category">
+            <option value="">All categories</option>
+          </select>
+        </div>
+        <p id="libraryMsg" class="msg" role="status"></p>
+        <ul id="library" class="library"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

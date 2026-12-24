@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wedding Photography</title>
+  <meta name="description" content="Wedding, engagement, pre-wedding, reception and birthday photography.">
+  <meta name="theme-color" content="#FF7A1A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke='%23FF7A1A' stroke-width='3'%3E%3Ccircle cx='12' cy='18' r='8'/%3E%3Ccircle cx='20' cy='14' r='8'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="animation.css">
+
+  <script>
+    document.documentElement.classList.add("js");
+    // If script.js cannot start (for example a typing mistake in supabase-config.js),
+    // show the page without effects instead of leaving sections invisible.
+    window.addEventListener("load", function () {
+      if (!window.siteReady) document.documentElement.classList.remove("js");
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase-config.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="animation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar glass">
+    <a class="brand" href="#home" data-studio="name">[STUDIO NAME]</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="navLinks" class="nav-links" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#packages">Packages</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HOME -->
+    <section id="home" class="hero wrap">
+      <div class="arch glass">
+        <svg class="hero-rings" viewBox="0 0 80 48" aria-hidden="true">
+          <circle cx="30" cy="26" r="18"/>
+          <circle cx="50" cy="22" r="18"/>
+          <path d="M50 4l-5-4h10z"/>
+        </svg>
+        <h1 data-studio="name">[STUDIO NAME]</h1>
+        <p class="tagline" data-studio="tagline">Your wedding, told in photographs you will want to hold on to</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#gallery">View Gallery</a>
+          <a class="btn btn-outline" href="#contact">Book Now</a>
+        </div>
+        <p class="hero-note">Weddings, engagements, pre-wedding shoots, receptions and birthdays</p>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT  (replace the [bracketed] text) -->
+    <section id="about" class="section wrap">
+      <div class="about-grid">
+        <div class="portrait reveal">
+          <i class="fa-solid fa-camera-retro" aria-hidden="true"></i>
+          <!-- Add a file named photographer.jpg next to index.html -->
+          <img src="photographer.jpg" alt="Our photographer" loading="lazy" onerror="this.remove()">
+        </div>
+        <div class="about-text glass card reveal">
+          <h2>Meet your photographer</h2>
+          <p>I am <strong>[PHOTOGRAPHER NAME]</strong>, and I photograph weddings the way families remember them: the haldi-stained laughter, the quiet look before the garlands, the grandparents who refuse to leave the dance floor.</p>
+          <p>You will not be asked to pose all day. I watch, I step in when the light or the family photo needs it, and then I get out of your way.</p>
+          <dl class="facts">
+            <div><dt>Years behind the camera</dt><dd>[X]+</dd></div>
+            <div><dt>Weddings covered</dt><dd>[X]+</dd></div>
+            <div><dt>Based in</dt><dd>[CITY]</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES -->
+    <section id="services" class="section wrap">
+      <header class="section-head reveal">
+        <h2>What we photograph</h2>
+        <p>Book a single function or the whole week of celebrations.</p>
+      </header>
+      <div class="services">
+        <article class="service glass card reveal">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i>
+          <h3>Wedding</h3>
+          <p>Rituals, portraits, family groups and every candid moment in between.</p>
+          <button type="button" class="link-btn" data-show="Wedding">See wedding photos</button>
+        </article>
+        <article class="service glass card reveal">
+          <i class="fa-solid fa-ring" aria-hidden="true"></i>
+          <h3>Engagement</h3>
+          <p>The ring exchange, the blessings and the first photos as a promised couple.</p>
+          <button type="button" class="link-btn" data-show="Engagement">See engagement photos</button>
+        </article>
+        <article class="service glass card reveal">
+          <i class="fa-solid fa-camera-retro" aria-hidden="true"></i>
+          <h3>Pre-wedding</h3>
+          <p>A relaxed shoot at a place that means something to the two of you.</p>
+          <button type="button" class="link-btn" data-show="Pre-wedding">See pre-wedding photos</button>
+        </article>
+        <article class="service glass card reveal">
+          <i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i>
+          <h3>Reception</h3>
+          <p>Stage greetings, speeches, dancing and the guests you barely got to see.</p>
+          <button type="button" class="link-btn" data-show="Reception">See reception photos</button>
+        </article>
+        <article class="service glass card reveal">
+          <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+          <h3>Birthday</h3>
+          <p>First birthdays to milestone years, from the cake to the group photo.</p>
+          <button type="button" class="link-btn" data-show="Birthday">See birthday photos</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. GALLERY  (photos come from Supabase) -->
+    <section id="gallery" class="section wrap">
+      <header class="section-head reveal">
+        <h2>Gallery</h2>
+        <p>Tap any photo to see it full screen.</p>
+      </header>
+      <div id="filters" class="filters" role="group" aria-label="Filter photos by category"></div>
+      <p id="galleryStatus" class="gallery-status" role="status"></p>
+      <div id="galleryGrid" class="gallery-grid"></div>
+      <div class="center">
+        <button id="moreBtn" type="button" class="btn btn-outline" hidden>Show more photos</button>
+      </div>
+    </section>
+
+    <!-- 5. PACKAGES AND REVIEWS  (edit prices and inclusions to match what you offer) -->
+    <section id="packages" class="section wrap">
+      <header class="section-head reveal">
+        <h2>Packages</h2>
+        <p>Every family celebrates differently, so each package can be adjusted.</p>
+      </header>
+      <div class="packages">
+        <article class="package glass card reveal">
+          <h3>Classic</h3>
+          <p class="price">&#8377; [PRICE]</p>
+          <ul>
+            <li>One photographer</li>
+            <li>One function, up to 6 hours</li>
+            <li>200 edited photos</li>
+            <li>Private online delivery</li>
+          </ul>
+          <button type="button" class="btn btn-outline" data-package="Classic">Ask about Classic</button>
+        </article>
+        <article class="package package-featured glass card reveal">
+          <h3>Signature</h3>
+          <p class="price">&#8377; [PRICE]</p>
+          <ul>
+            <li>Photographer and videographer</li>
+            <li>Two functions</li>
+            <li>400 edited photos</li>
+            <li>Highlight film and one album</li>
+          </ul>
+          <button type="button" class="btn btn-primary" data-package="Signature">Ask about Signature</button>
+        </article>
+        <article class="package glass card reveal">
+          <h3>Grand</h3>
+          <p class="price">&#8377; [PRICE]</p>
+          <ul>
+            <li>Team of three or more</li>
+            <li>All wedding functions</li>
+            <li>Pre-wedding shoot</li>
+            <li>Full film and two albums</li>
+          </ul>
+          <button type="button" class="btn btn-outline" data-package="Grand">Ask about Grand</button>
+        </article>
+      </div>
+
+      <header class="section-head reveal reviews-head">
+        <h2>From our couples</h2>
+      </header>
+      <!-- Paste REAL reviews here, with each client's permission. -->
+      <div class="reviews">
+        <figure class="review glass card reveal">
+          <blockquote>[Paste a real client's review here.]</blockquote>
+          <figcaption>[Couple's names], [function], [city]</figcaption>
+        </figure>
+        <figure class="review glass card reveal">
+          <blockquote>[Paste a real client's review here.]</blockquote>
+          <figcaption>[Couple's names], [function], [city]</figcaption>
+        </figure>
+        <figure class="review glass card reveal">
+          <blockquote>[Paste a real client's review here.]</blockquote>
+          <figcaption>[Client's name], [function], [city]</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="section wrap">
+      <header class="section-head reveal">
+        <h2>Tell us your date</h2>
+        <p>Fill in the form and it opens in WhatsApp, ready to send.</p>
+      </header>
+      <div class="contact-grid">
+        <div class="contact-info glass card reveal">
+          <h3>Talk to us</h3>
+          <a class="contact-line" data-link="phone" href="#contact">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <span data-studio="phone">[PHONE NUMBER]</span>
+          </a>
+          <a class="contact-line" data-link="email" href="#contact">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <span data-studio="email">[EMAIL]</span>
+          </a>
+          <p>Wedding dates fill up early, especially in the auspicious months. Ask as soon as your muhurat is fixed.</p>
+        </div>
+
+        <form id="enquiryForm" class="glass card reveal">
+          <div class="field">
+            <label for="fName">Your name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" maxlength="60" required>
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone number</label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+ \-]{8,18}" title="Enter 8 to 18 digits" required>
+          </div>
+          <div class="field">
+            <label for="fEvent">Occasion</label>
+            <select id="fEvent" name="event" required>
+              <option value="">Choose one</option>
+              <option>Wedding</option>
+              <option>Engagement</option>
+              <option>Pre-wedding</option>
+              <option>Reception</option>
+              <option>Birthday</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fDate">Date (if fixed)</label>
+            <input id="fDate" name="date" type="date">
+          </div>
+          <div class="field field-wide">
+            <label for="fVenue">Venue or city</label>
+            <input id="fVenue" name="venue" type="text" maxlength="80">
+          </div>
+          <div class="field field-wide">
+            <label for="fMessage">Anything else we should know?</label>
+            <textarea id="fMessage" name="message" rows="4" maxlength="500"></textarea>
+          </div>
+          <div class="field field-wide">
+            <button type="submit" class="btn btn-primary">Send on WhatsApp</button>
+            <p id="formStatus" class="form-status" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand" data-studio="name">[STUDIO NAME]</p>
+      <div class="socials">
+        <a data-link="whatsapp" href="#contact" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </a>
+        <a data-link="instagram" href="#contact" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+      </div>
+      <p class="footer-contact">
+        <a data-link="email" href="#contact"><span data-studio="email">[EMAIL]</span></a>
+        <a data-link="phone" href="#contact"><span data-studio="phone">[PHONE NUMBER]</span></a>
+      </p>
+      <p>&copy; <span id="year">2026</span> <span data-studio="name">[STUDIO NAME]</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lb-btn lb-close" aria-label="Close">&times;</button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Previous photo">&#8249;</button>
+    <figure>
+      <img id="lbImage" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" aria-label="Next photo">&#8250;</button>
+  </dialog>
+</body>
+</html>
